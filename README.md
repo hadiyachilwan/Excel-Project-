@@ -28,7 +28,7 @@ Understand customer purchasing behavior across different devices and payment met
 
 This dashboard provides an overview of overall sales performance and business growth.
 
-Key Performance Indicators (KPIs):
+**Key Performance Indicators (KPIs):**
 
 Total Revenue
 
@@ -46,7 +46,7 @@ Total Brands
 
 Average Rating
 
-Visualizations:
+**Visualizations:**
 
 Average Discount by Category
 
@@ -74,11 +74,11 @@ Subcategory
 
 Purchase Month
 
-**2. Customer, Returns & Operations Analysis Dashboard
-**
+**2. Customer, Returns & Operations Analysis Dashboard**
+
 This dashboard focuses on customer returns, order delivery performance, and operational analysis.
 
-Key Performance Indicators (KPIs):
+**Key Performance Indicators (KPIs):**
 
 Return Rate %
 
@@ -102,7 +102,7 @@ Return & Non-Return Rate by Category
 
 Return vs Non-Return Distribution
 
-Interactive Filters:
+**Interactive Filters:**
 
 Location
 
@@ -112,7 +112,7 @@ Category
 
 Purchase Year
 
-Key Insights
+**Key Insights**
 
 Electronics is the highest revenue-generating category.
 
@@ -128,7 +128,7 @@ Delivery status analysis highlights the distribution of delivered, delayed, in-t
 
 Shipping time varies across different locations.
 
-Tools & Technologies
+**Tools & Technologies**
 
 Microsoft Excel 
 
@@ -144,7 +144,7 @@ Interactive Dashboards
 
 Data Analysis and Visualization
 
-Project Outcome
+**Project Outcome**
 
 Through this project, I developed practical skills in data cleaning, data analysis, KPI development, Pivot Tables, data visualization, and interactive dashboard creation.
 
