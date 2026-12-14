@@ -1,12 +1,12 @@
 Amazon E-Commerce Sales & Returns Analysis | Excel Dashboard
 
-Project Overview
+**Project Overview**
 
 This project focuses on analyzing Amazon E-Commerce data using Microsoft Excel / WPS Office. The dataset contains 1 million records and provides insights into sales performance, customer purchasing behavior, product categories, revenue distribution, returns, and delivery operations.
 
 Two interactive dashboards were created to analyze business performance and identify important trends and patterns in the e-commerce business.
 
-Project Objectives
+**Project Objectives**
 
 Analyze overall sales and revenue performance.
 
@@ -22,9 +22,9 @@ Monitor delivery status and shipping performance.
 
 Understand customer purchasing behavior across different devices and payment methods.
 
-Dashboards
+**Dashboards**
 
-1. Sales & Business Performance Dashboard
+**1. Sales & Business Performance Dashboard**
 
 This dashboard provides an overview of overall sales performance and business growth.
 
@@ -74,8 +74,8 @@ Subcategory
 
 Purchase Month
 
-2. Customer, Returns & Operations Analysis Dashboard
-
+**2. Customer, Returns & Operations Analysis Dashboard
+**
 This dashboard focuses on customer returns, order delivery performance, and operational analysis.
 
 Key Performance Indicators (KPIs):
@@ -90,7 +90,7 @@ Average Review Count
 
 Total Locations
 
-Visualizations:
+**Visualizations:**
 
 Delivery Status Distribution
 
@@ -130,7 +130,7 @@ Shipping time varies across different locations.
 
 Tools & Technologies
 
-Microsoft Excel / WPS Office
+Microsoft Excel 
 
 Pivot Tables
 
